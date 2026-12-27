@@ -1,0 +1,19 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "khadkakiran739-hash.github",
+  "orientation": "landscape",
+  "scope": "/cars racing 3D/",
+  "short_name": "khadkakiran739-hash.github",
+  "start_url": "/cars racing 3D/",
+  "theme_color": "#ffffff",
+  "id": "/cars racing 3D/",
+  "description": "Upload the main game files and resources for Car Racing 3D.",
+  "lang": "en",
+  "categories": [
+    "cars",
+    "entertainment",
+    "games"
+  ]
+}
